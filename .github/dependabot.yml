@@ -1,5 +1,5 @@
-# Dependabot - GreenLoop standard config. Policy: IT Glue "Dependabot policy".
-#   Weekly on Monday (GitHub Actions / Docker: monthly); minor + patch grouped into one PR per
+# Dependabot - GreenLoop standard config.
+#   Monthly; minor + patch grouped into one PR per
 #   ecosystem; each major gets its own PR for manual review; new releases wait
 #   3 days (majors 14 where the ecosystem supports it) before a PR is opened.
 #   Security updates are exempt from the schedule and the cooldown.
@@ -10,8 +10,7 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
       time: "06:00"
       timezone: "America/Los_Angeles"
     cooldown:
